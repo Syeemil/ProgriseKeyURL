@@ -1,0 +1,9 @@
+data/
+artifacts/
+*.csv
+*.zip
+*.pt
+*.joblib
+kaggle.json
+__pycache__/
+.ipynb_checkpoints/
