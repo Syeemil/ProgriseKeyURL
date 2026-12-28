@@ -1,4 +1,4 @@
-# url-progrise-key
+# ProgriseKeyURL
 
 Malicious URL detection final project (UMM Machine Learning) using a LightGBM lexical baseline alongside Character CNN and Character BiGRU on `sid321axn/malicious-urls-dataset`.
 
