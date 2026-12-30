@@ -1,9 +1,27 @@
+@'
+# Python / cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Secrets / Kaggle
+kaggle.json
+*.env
+
+# Data & heavy model weights (keep backed up in Google Drive)
 data/
-artifacts/
 *.csv
 *.zip
 *.pt
+*.pth
 *.joblib
-kaggle.json
-__pycache__/
-.ipynb_checkpoints/
+*.pkl
+!results/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Path .gitignore -Encoding UTF8
