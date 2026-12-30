@@ -1,5 +1,4 @@
-@'
-lightgbm
+﻿lightgbm
 torch
 scikit-learn
 pandas
@@ -8,4 +7,3 @@ matplotlib
 seaborn
 streamlit
 joblib
-'@ | Set-Content -Path requirements.txt -Encoding UTF8
