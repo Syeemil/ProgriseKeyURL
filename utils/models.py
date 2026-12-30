@@ -129,9 +129,6 @@ def predict_proba_torch(model: nn.Module, token_ids: list[int], device: Optional
 
 
 def predict_proba_lgb(model: Any, features: Dict[str, float]) -> np.ndarray:
-    feature_names = getattr(model, "feature_name_", None)
-    if feature_names:
-        row = [[features.get(name, 0.0) for name in feature_names]]
-    else:
-        row = [list(features.values())]
+    values = [np.float64(v) for v in list(features.values())[:16]]
+    row = np.asarray([values], dtype=np.float64)
     return np.asarray(model.predict_proba(row)[0], dtype=float)
