@@ -1,0 +1,11 @@
+@'
+lightgbm
+torch
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+joblib
+'@ | Set-Content -Path requirements.txt -Encoding UTF8
